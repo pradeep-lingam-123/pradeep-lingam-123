@@ -1,0 +1,30 @@
+name: Refresh pixel room
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [room.py, .github/workflows/room.yml]
+permissions:
+  contents: write
+concurrency: room
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 room.py out/room.svg
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # One commit on its own branch, replaced each time, so main stays clean
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rfq --cached .
+          mv out/room.svg room.svg
+          git add -f room.svg
+          git commit -qm "Refresh pixel room"
+          git push -f origin output

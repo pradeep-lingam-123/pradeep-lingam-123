@@ -1,3 +1,7 @@
+<p align="center"><img src="https://raw.githubusercontent.com/pradeep-lingam-123/pradeep-lingam-123/output/room.svg" width="100%" alt="Pixel art of my home lab: a desk with two monitors, a window over Lancaster, and a ginger cat asleep on a server rack."></p>
+
+<p align="center"><sub>The window shows the weather in Lancaster. The monitor scrolls my latest commits, and the shelf holds a book for each language I use.</sub></p>
+
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Pradeep Lingam Rajalingam. MSc Cyber Security, Lancaster University. SOC, IAM and detection engineering. I attack my own lab, then write the rules that catch it."></p>
 
 <p align="center"><a href="https://pradeep-lingam.higgsfield.app"><img src="assets/portfolio.svg" width="100%" alt="Visit my portfolio at pradeep-lingam.higgsfield.app"></a></p>
